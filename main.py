@@ -4,7 +4,7 @@ Strategy (chosen from the dev window's own numbers, not from a hunch):
   - Dev drift is small but positive (+287 bps over 24h, +0.20 bps/bar) while
     1-minute noise is ~7.2 bps/bar and a full-size round trip costs ~30 bps,
     so fast signals churn themselves to death (simulated EMA 8/21: -107 USDC).
-  - Slow trend survives: price above/below its 30-bar vs 120-bar SMA cross,
+  - Slow trend endures: price above/below its 30-bar vs 120-bar SMA cross,
     confirmed for 3 consecutive bars, kept the bot invested for 850 of 1440
     bars, dodged the worst of the late-day slide, and beat buy-and-hold in
     simulation (+31.5 vs +25.3 USDC) with max drawdown ~1%.
